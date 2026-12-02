@@ -1,0 +1,101 @@
+{
+  "best_model": "Logistic Regression",
+  "cv_results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9943,
+      "F1 Score": 0.9943,
+      "High Risk Recall": 0.9827
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.9558,
+      "F1 Score": 0.9557,
+      "High Risk Recall": 0.9093
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9721,
+      "F1 Score": 0.9721,
+      "High Risk Recall": 0.9309
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.983,
+      "F1 Score": 0.983,
+      "High Risk Recall": 0.956
+    }
+  ],
+  "train_accuracy": 0.9952,
+  "test_accuracy": 0.9944,
+  "report": {
+    "Low": {
+      "precision": 0.9964539007092199,
+      "recall": 0.9972397476340694,
+      "f1-score": 0.9968466692944422,
+      "support": 2536.0
+    },
+    "Medium": {
+      "precision": 0.993309315491508,
+      "recall": 0.9922879177377892,
+      "f1-score": 0.992798353909465,
+      "support": 1945.0
+    },
+    "High": {
+      "precision": 0.9884169884169884,
+      "recall": 0.9884169884169884,
+      "f1-score": 0.9884169884169884,
+      "support": 518.0
+    },
+    "accuracy": 0.9943988797759552,
+    "macro avg": {
+      "precision": 0.9927267348725722,
+      "recall": 0.9926482179296157,
+      "f1-score": 0.9926873372069652,
+      "support": 4999.0
+    },
+    "weighted avg": {
+      "precision": 0.9943976216902509,
+      "recall": 0.9943988797759552,
+      "f1-score": 0.9943980699509132,
+      "support": 4999.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2529,
+      7,
+      0
+    ],
+    [
+      9,
+      1930,
+      6
+    ],
+    [
+      0,
+      6,
+      512
+    ]
+  ],
+  "feature_importance": {
+    "cpu_usage_percent": 8.287264389319827,
+    "ram_usage_percent": 6.255696641475819,
+    "disk_usage_percent": 2.3143934300934124,
+    "network_usage_percent": 2.355463742273997,
+    "active_jobs": 0.1495349204956955,
+    "idle_time_minutes": 0.19003261939944135,
+    "power_consumption_watts": 1.0019497929969305,
+    "temperature_celsius": 3.5491994738190384
+  },
+  "features": [
+    "cpu_usage_percent",
+    "ram_usage_percent",
+    "disk_usage_percent",
+    "network_usage_percent",
+    "active_jobs",
+    "idle_time_minutes",
+    "power_consumption_watts",
+    "temperature_celsius"
+  ]
+}
